@@ -68,7 +68,7 @@
 //    { name: "Keyboard", inStock: true }
 //  ];
 //  const available = products.filter(p => p.inStock);
-//  console.log(available);
+//   console.log(available);
   
   
 
@@ -93,12 +93,12 @@
 
 
 
-//  console.log('A');
+//   console.log('A');
 
-//setTimeout(() => console.log('B'), 0);
+// setTimeout(() => console.log('B'), 0);
 
-//Promise.resolve()
-//    .then(() => console.log('C'))
-//    .then(() => console.log('D'));
+// Promise.resolve()
+//     .then(() => console.log('C'))
+//     .then(() => console.log('D'));
 
-//console.log('E');
+// console.log('E');
